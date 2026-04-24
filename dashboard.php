@@ -9,7 +9,7 @@ require_once "Controller/PostController.php";
 Session::start();
 // Auth::login_redirect();  
 
-// $user_type = Auth::user()->user_type == 1 ? "Administrator" : "Moderator";
+// $user_type = Auth::user()->user_type == 1 ? "Administrator" : "Moderator";o
 
 $total_posts = count(PostController::index()) ;
 
