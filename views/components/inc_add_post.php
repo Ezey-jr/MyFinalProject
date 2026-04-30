@@ -42,7 +42,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     // moving uploaded file
     move_uploaded_file($tmp_file, $full_file_path);
-
+    
     // arrange the data 
     $data = [
       'title' => $title,

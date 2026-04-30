@@ -17,7 +17,7 @@ class Message {
 
         return false;
     }
-
+    
     public static function getMessage (){
         $message = $_SESSION['message'];
         Session::delete("message");

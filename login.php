@@ -8,7 +8,7 @@ Auth::logout_redirect();
 if(Message::check()){
     print Message::getMessage();
 }
-var_dump($errors);
+// var_dump($errors);
 ?>
 
 <!DOCTYPE html>
@@ -54,13 +54,17 @@ var_dump($errors);
 
 
             <!-- will be displaying errors here -->
-
-            <!-- <div class="errors">
+             <?php if (!empty($errors)) { ?>
+                <div class="errors">
                     <ul>
-                        <li class="error">Password not correct</li>
+                        <?php foreach ($errors as $error) { ?>
+                            <li class="error"><?= $error ?></li>
+                        <?php } ?>
                     </ul>
-            </div> -->
-
+                </div>
+            <?php } ?>
+            
+            
             <form action="" method="post">
                 <div class="signUpData">
                     <i class="fa-regular fa-envelope"></i>
