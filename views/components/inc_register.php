@@ -4,7 +4,7 @@ require_once "Core/Session.php";
 require_once "Core/Message.php";
 
 // start session everytime
-Session::start();
+// Session::start();
 
 $errors = [];
 
@@ -31,7 +31,7 @@ if ($_SERVER['REQUEST_METHOD'] === "POST") {
         }
 
         // checking if email exist
-        if (UserController::emailExist($email)) {
+        if (UserController::emailExist($email)) {  
             $errors[] = "email already exist";
         }
 

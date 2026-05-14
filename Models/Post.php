@@ -23,7 +23,7 @@ class Post
             if ($stmt->execute($data)) {
                 return true;
             } else {
-                return false;
+                return false;   
             }
         }
     }

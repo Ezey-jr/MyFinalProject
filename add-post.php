@@ -6,7 +6,7 @@ include_once "views/components/inc_add_post.php";
 $page_title = "Add New Post";
 
 $total_posts = count(PostController::index()) ;
-// $user_type = Auth::user()->user_type == 1 ? "Administrator" : "Moderator"; 
+// $user_type = Auth::user()->user_type == 1 ? "Administrator" : "Moderator";o 
 
 include_once "views/layouts/header.php";
 ?>
@@ -115,7 +115,7 @@ include_once "views/layouts/header.php";
               <div class="form-group">
                 <label class="form-label" for="status">Status</label>
                 <select class="form-select" id="status" name="status">
-                  <option value="draft"     <?php echo (($_POST['status'] ?? '') === 'draft')     ? 'selected' : ''; ?>>Draft</option>
+                  <option value="draft"     <?php echo (($_POST['status'] ?? '') === 'draft') ? 'selected' : ''; ?>>Draft</option>
                   <option value="published" <?php echo (($_POST['status'] ?? '') === 'published') ? 'selected' : ''; ?>>Published</option>
                 </select>
               </div>
